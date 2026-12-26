@@ -44,7 +44,6 @@ This platform solves all three by transforming raw Parquet filings into a produc
 
 ## Dashboard Showcase
 
-All screenshots below are auto-cropped directly from the **1920×1080 Power BI Desktop canvas** via [`06_Imsge/crop_screenshots.py`](06_Imsge/crop_screenshots.py).
 
 ### 1. Executive Cover — Home
 
